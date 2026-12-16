@@ -1,0 +1,13 @@
+{
+  "days": [
+    {
+      "day": 1,
+      "places": [
+        "Marina Beach",
+        "Kapaleeshwarar Temple"
+      ],
+      "notes": "Visit the beach first, then take a break before the temple."
+    }
+  ],
+  "summary": "A short Chennai day plan using attractions from the sample dataset."
+}
