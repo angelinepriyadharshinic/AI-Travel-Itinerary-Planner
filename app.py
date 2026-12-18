@@ -140,7 +140,7 @@ Dataset: {json.dumps(prompt_data, ensure_ascii=False)}"""
             st.warning(f"First AI plan rejected: {message}. Regenerating once.")
             retry_prompt=prompt+"\nYour previous output failed validation: "+message+". Regenerate a valid plan."
             response=client.chat.completions.create(
-                model="llama-3.3-70b-versatile",
+                model="openai/gpt-oss-120b",
                 messages=[{"role":"system","content":"Return strict JSON only. Follow every constraint."},
                           {"role":"user","content":retry_prompt}],
                 temperature=0.1,
